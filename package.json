@@ -1,0 +1,16 @@
+{
+  "name": "zhuoheijian-single-file",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "淮上牌局：单文件离线捉黑尖（三人、明暗黑尖、底牌、顺/联/炸、出牌记录、合成音乐与音效）",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XXXMonkey/zhuoheijian.git"
+  },
+  "homepage": "https://xxxmonkey.github.io/zhuoheijian/",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/logic.test.cjs tests/audio.test.cjs"
+  }
+}
