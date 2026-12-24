@@ -7,6 +7,12 @@
 - GitHub 公开仓库：<https://github.com/XXXMonkey/zhuoheijian>
 - 在线试玩（GitHub Pages）：<https://xxxmonkey.github.io/zhuoheijian/>
 
+## 预览
+
+![桌面牌局](https://xxxmonkey.github.io/zhuoheijian/docs/assets/2026-12-22-zhuoheijian-play-hidden.png)
+
+![手机牌局](https://xxxmonkey.github.io/zhuoheijian/docs/assets/2026-12-22-zhuoheijian-play-hidden-mobile.png)
+
 ## 打开方式
 
 - Windows：双击 `zhuoheijian.html`，推荐 Chrome / Edge。
